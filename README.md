@@ -10,13 +10,15 @@ Disclaimer: This is an independent educational project and is not affiliated wit
 
 Project Scope
 * Product Analysis
-* Requirement Analysis
+* Requirements
 * Test Strategy
-* Test Scenario
+* User Stories and Acceptance criteria
+* Use Cases
+* Test Scenarios
 * Test Cases (F, NF, BR, S)
 * Automated Test Cases
 * Bug Reports
-* Test Summary
+* Test Summary Report
 
 Tools
 * GitHub
