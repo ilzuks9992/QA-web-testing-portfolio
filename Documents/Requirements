@@ -12,7 +12,7 @@ Last Updated: 2026-08-20
 
 ### Functional Requirements
 
-User Flow 1 – Visitor Experience
+### Functional Area 1 – Public Website and Visitor Features
 
 Navigation
 * FR-001 The system shall provide a navigation menu on all public pages.
@@ -92,7 +92,7 @@ Click-to-Call
 * FR-059 The system shall initiate a phone call using the selected phone number when the user selects the click-to-call option.
 * FR-060 The system shall redirect the user to the device calling application to complete the phone call.
 
-User Flow 2 – Ticket Purchase
+### Functional Area 2: Ticket Search and Purchase
 
 Train Search
 
@@ -124,7 +124,7 @@ Ticket Purchase
 * FR-080 The system shall allow authenticated users to remove a saved route from their Favourite Routes.
 
 
-### User Flow 3 – Registered User. 
+### Functional Area 3 – Account Access and Management
 
 My Account
 
