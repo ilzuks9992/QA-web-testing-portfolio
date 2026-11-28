@@ -1,0 +1,531 @@
+### Document Information
+
+Document  Use Cases 
+Identifier  QA-UC-2026-001 
+Project: QA Portfolio – Vivi.lv Manual Testing
+Website: https://www.vivi.lv
+Version: 1.0
+Author: Ilze Brakovska
+Created: 2026-11-27
+Last Updated:
+
+
+# 1. Public Website Functionality
+
+UC-001 Navigate the Website
+Primary Actor  Website Visitor 
+Preconditions  The user has opened the Vivi.lv website. 
+Trigger  The user wants to access a website page or section. 
+Postconditions  The selected page or section is displayed. 
+Main Flow:
+1. The user opens the website.
+2. The system displays the main navigation menu.
+3. The user selects a navigation menu item.
+4. The system opens the corresponding page or section.
+5. The user can continue navigating the website.
+Alternative Flows:
+- A1: The selected page is unavailable. The system displays an appropriate error message.
+
+UC-002 Change Website Language
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website. 
+ Trigger  The user wants to view the website in another available language. 
+ Postconditions  The website displays the selected language. 
+Main Flow:
+1. The user accesses the language selection control.
+2. The system displays the available languages.
+3. The user selects a language.
+4. The system updates the website language.
+5. The user navigates to another page.
+6. The system preserves the selected language during navigation.
+
+UC-003 View Notifications and Announcements
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the Home Page. 
+ Trigger  The user wants to view current news and announcements.
+Postconditions: The user has viewed the available news and announcements.
+Main Flow:
+1. The user opens the Home Page.
+2. The system displays the Notifications button.
+3. The user selects the button.
+4. The system opens a collapsible notifications panel.
+5. The user expands the panel.
+6. The system displays the available news and announcements.
+7. The user may collapse the panel to hide the list.
+Alternative Flows:
+- A1: No notifications are available. The panel displays an empty state or indicates that there are no current announcements.
+- A2: The user collapses the panel. The system hides the news and announcements.
+
+UC-004 Browse News Articles
+Primary Actor: Website Visitor
+Preconditions: The user has opened the website.
+Trigger: The user wants to browse news articles.
+Postconditions: The user has viewed a news article summary or opened an article.
+Main Flow:
+1. The user navigates to the News section.
+2. The system displays a list of news article summaries.
+3. The user moves forward or backward through the list.
+4. The system displays the next or previous news article summaries.
+5. The user selects an article.
+6. The system displays the selected article.
+Alternative Flows:
+- A1: No news articles are available. The system displays an appropriate message.
+- A2: The selected article is unavailable. The system informs the user.
+
+UC-005 Search for News Articles
+Primary Actor: Website Visitor
+Preconditions: The user is on the Home Page.
+Trigger: The user wants to find a news article using a keyword.
+Postconditions: Matching news articles are displayed, or the user is informed that no matches were found.
+Main Flow:
+1. The user selects the Search button at the top of the Home Page.
+2. The system displays a search field.
+3. The user enters a keyword related to the desired news article.
+4. The user submits the search.
+5. The system displays a list of news articles matching the keyword.
+6. The user selects an article from the results.
+7. The system displays the selected article.
+Alternative Flows:
+- A1: No articles match the keyword. The system informs the user that no matching results are available.
+- A2: The search field is empty. The system prompts the user to enter a keyword.
+- A3: A selected article is unavailable. The system informs the user.
+
+UC-006 View Service Changes
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website. 
+ Trigger  The user wants to check changes affecting train services. 
+ Postconditions  Information about the selected route's service changes is displayed. 
+Main Flow:
+1. The user navigates to the Service Changes section.
+2. The system displays available service change information.
+3. The user selects a route.
+4. The system displays service changes associated with the selected route.
+5. The user reviews the available information.
+Alternative Flows:
+- A1: No service changes are available for the selected route. The system communicates that no relevant information is available.
+- A2: The user selects another route. The system updates the displayed information.
+
+UC-007 Use the Interactive Map
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website. 
+ Trigger  The user wants to explore railway routes and map information. 
+ Postconditions  The user has viewed or interacted with the available map information. 
+Main Flow:
+1. The user navigates to the interactive map.
+2. The system displays the map and available railway information.
+3. The user moves around the map.
+4. The user zooms in or out using the available controls.
+5. The user changes the map language using the available language control.
+6. The system updates the map language.
+7. The user can select an interactive map element to view additional information, where supported.
+Alternative Flows:
+- A1: The selected map element has no additional information available. The system maintains the map view.
+
+UC-008 View Train Information
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website.
+ Trigger  The user wants to view information about a train. 
+ Postconditions  The selected train information is displayed. 
+Main Flow:
+1. The user navigates the interactive map.
+2. The system displays available railway routes and train indicators.
+3. The user selects a train indicator.
+4. The system displays the corresponding train information.
+5. The user reviews the available details.
+Alternative Flows:
+- A1: No additional train information is available for the selected element. The system maintains the map view.
+- A2: The user selects another train. The system displays the corresponding information.
+
+UC-009 View Station Information
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website.
+ Trigger  The user wants to view information about a railway station. 
+ Postconditions  Information associated with the selected station is displayed. 
+Main Flow:
+1. The user navigates to the interactive map.
+2. The user selects a railway station.
+3. The system displays information about the selected station.
+4. The system displays nearby train information button.
+5. The user reviews the displayed information.
+Alternative Flows:
+- A1: No nearby train information is available. The system communicates that no relevant information is available.
+- A2: The user selects another station. The system updates the displayed information.
+
+UC-010 Search for Train Information on the Map
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website.
+ Trigger  The user wants to find a train and view its route on the map. 
+ Postconditions  The selected train route is displayed on the map when matching information is available. 
+Main Flow:
+1. The user navigates to the interactive map.
+2. The user opens the train search functionality on the map.
+3. The system offers drop down list with available stations
+4. The system offers drop down list with available routes
+5. The system displays list with nearest trains
+6. The user enters or selects the required search information.
+7. The user starts the search.
+8. The system displays matching train information.
+9. The user selects a train.
+10. The system displays the selected train on the map.
+Alternative Flows:
+- A1: No matching train information is found. The system informs the user.
+
+UC-011 View and Use Customer Service Contact Information
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website. 
+ Trigger  The user wants to contact customer service. 
+ Postconditions  The user has accessed the available contact information or initiated communication. 
+Main Flow:
+1. The user opens contacts section.
+2. The system displays available contact information.
+3. The user selects a telephone number or email address.
+4. The system initiates a phone call or opens the default email application, depending on the selected contact option.
+Alternative Flows:
+- A1: The user's device does not support the selected contact action. The contact information remains available for manual use.
+
+UC-012 Submit a Contact Form
+ Primary Actor  Website Visitor 
+ Preconditions  The user has accessed the contact form. 
+ Trigger  The user wants to send an inquiry to Vivi. 
+ Postconditions  The inquiry is submitted successfully, or the user receives information about why submission could not be completed. 
+Main Flow:
+1. The user opens the contact form.
+2. The system displays the available form fields.
+3. The user enters the required information.
+4. The user attaches a file, if needed.
+5. The user submits the form.
+6. The system validates and processes the submission.
+7. The system displays feedback about the submission result.
+Alternative Flows:
+- A1: Required information is missing. The system displays validation messages.
+- A2: The user enters invalid information. The system identifies the relevant fields.
+- A3: The user uploads an invalid or unsupported file. The system informs the user.
+- A4: The submission is not completed. The system informs the user.
+
+UC-013 Configure Accessibility Settings
+ Primary Actor  Website Visitor 
+ Preconditions  The user has opened the website. 
+ Trigger  The user wants to adjust the website interface. 
+ Postconditions  The selected accessibility settings are applied to the relevant interface elements. 
+Main Flow:
+1. The user opens the accessibility settings.
+2. The system displays the available accessibility options.
+3. The user selects an accessibility option.
+4. The system applies the selected setting.
+5. The user reviews the interface changes.
+Alternative Flows:
+- A1: The user selects another accessibility option. The system applies the new setting.
+- A2: The user restores the default settings. The system returns the interface to its default appearance.
+
+
+# 2. Train Search and Ticket Purchasing
+
+UC-014 Search for Train Connections
+ Primary Actor  User 
+ Preconditions  The user has accessed the train search functionality in the homepage. 
+ Trigger  The user wants to find a suitable train connection. 
+ Postconditions  Matching train connections are displayed, or the user is informed that no results are available. 
+Main Flow:
+1. The user selects a departure station.
+2. The user selects a destination station.
+3. The user selects a travel date.
+4. The user starts the search.
+5. The system validates the search criteria.
+6. The system displays matching train connections.
+7. The user reviews the search results.
+Alternative Flows:
+- A1: Required search information is missing. The system displays a validation message.
+- A2: No trains match the selected criteria. The system informs the user.
+- A3: The user changes the departure station, destination station or travel date. The system performs a new search using the updated criteria.
+
+UC-015 Sort Search Results and View Train Details
+ Primary Actor  User 
+ Preconditions  Train search results are displayed. 
+ Trigger  The user wants to sort or review available train connections. 
+ Postconditions  The search results are displayed according to the selected sorting option, or train details are displayed. 
+Main Flow:
+1. The user reviews the available train connections.
+2. The user selects an available sorting option.
+3. The system updates the order of the search results.
+4. The user selects a train connection.
+5. The system displays detailed information about the selected train.
+6. The user reviews the train details.
+Alternative Flows:
+- A1: The user selects another sorting option. The system updates the results accordingly.
+
+UC-016 Select a Ticket
+ Primary Actor  User 
+ Preconditions  The user has accessed the ticket selection page. 
+ Trigger  The user wants to select a ticket for purchase. 
+ Postconditions  A ticket type and its available options are selected for purchase. 
+Main Flow:
+1. The user accesses the ticket selection page.
+2. The system displays available ticket types.
+3. The user selects a ticket type.
+4. The system displays the corresponding ticket options.
+5. The user selects an available ticket option.
+6. The system confirms the selection.
+7. The user proceeds with the purchase.
+Alternative Flows:
+- A1: The user does not select a required ticket option. The system requests the missing selection.
+- A2: The user changes the selected ticket type. The system updates the available ticket options.
+
+UC-017 Purchase a Ticket as a Guest
+ Primary Actor  Unauthenticated User 
+ Preconditions  The user has selected an available ticket and is not signed in. 
+ Trigger  The user wants to purchase a ticket without signing in. 
+ Postconditions  The purchase is completed successfully, or the user receives feedback about an unsuccessful purchase. 
+Main Flow:
+1. The user proceeds to the ticket purchase process.
+2. The system provides the available purchase options.
+3. The user selects the guest purchase option.
+4. The user fills in email field and confirms
+5. The system displays the available payment methods.
+6. The user selects a payment method.
+7. The user proceeds with the payment.
+8. The system processes the purchase.
+9. The system displays feedback about the purchase result.
+Alternative Flows:
+- A1: The user chooses to register before completing the purchase.
+- A2: The user does not select a required payment method. The system requests the missing selection.
+- A3: The payment cannot be completed. The system informs the user.
+- A4: The user cancels the purchase process.
+
+UC-018 Purchase a Ticket as an Authenticated User
+ Primary Actor  Registered User 
+ Preconditions  The user is signed in and has selected an available ticket. 
+ Trigger  The user wants to purchase a ticket using an authenticated account. 
+ Postconditions  The purchase is completed successfully, or the user receives feedback about an unsuccessful purchase. 
+Main Flow:
+1. The user proceeds to the ticket purchase process.
+2. The system recognises the authenticated user.
+3. The user continues with the purchase.
+4. The system displays the available payment methods.
+5. The user selects a payment method.
+6. The user proceeds with the payment.
+7. The system processes the purchase.
+8. The system displays feedback about the purchase result.
+Alternative Flows:
+- A1: The user changes the selected ticket before completing the purchase.
+- A2: The user does not select a required payment method. The system requests the missing selection.
+- A3: The payment cannot be completed. The system informs the user.
+- A4: The user cancels the purchase process.
+
+
+# 3. User Account and Personal Settings
+
+UC-019 Register an Account
+Primary Actor: Website Visitor
+Preconditions: The user has opened the registration section.
+Trigger: The user wants to create an account.
+Postconditions: The account is created, or the user is informed that registration could not be completed.
+Main Flow:
+1. The user opens the registration section.
+2. The system displays the registration form.
+3. The user enters the required registration information.
+4. The user submits the form.
+5. The system validates the information.
+6. The system processes the registration.
+7. The system confirms the result.
+Alternative Flows:
+- A1: Required information is missing or invalid. The system displays validation feedback and asks the user to correct the information.
+- A2: Registration cannot be completed. The system informs the user.
+
+UC-020 Sign In
+Primary Actor: Registered User
+Preconditions: The user has an account and has opened the sign-in section.
+Trigger: The user wants to access the My Account area.
+Postconditions: The user is signed in and can access My Account, or is informed that sign-in failed.
+Main Flow:
+1. The user opens the sign-in section.
+2. The system displays the sign-in form.
+3. The user enters their registered email address and password.
+4. The user submits the form.
+5. The system validates the credentials.
+6. The system authenticates the user.
+7. The system provides access to the My Account area.
+Alternative Flows:
+- A1: Sign-in information is incomplete. The system prompts the user to provide the missing information.
+- A2: The credentials are invalid. The system displays an error message.
+- A3: The user makes repeated unsuccessful attempts. The system responds according to the security requirements.
+- A4: Sign-in cannot be completed. The system informs the user.
+     
+UC-021 View and Manage Profile Information
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated. 
+ Trigger  The user wants to view or manage profile information. 
+ Postconditions  The user has viewed or updated the available profile information. 
+Main Flow:
+1. The user opens the My Account section.
+2. The system displays the available account sections.
+3. The user opens the profile management section.
+4. The system displays the user's profile information and registered contact details.
+5. The user accesses the available profile management options.
+6. The user manages discount card information using the available controls.
+7. The user adds or updates an email address for ticket delivery.
+8. The system processes the changes and displays feedback.
+Alternative Flows:
+- A1: No discount cards are associated with the account. The system displays the available empty state.
+- A2: The user enters invalid information. The system displays validation feedback.
+- A3: The requested update cannot be completed. The system informs the user.
+
+UC-022  View and Manage Purchased Tickets
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated. 
+ Trigger  The user wants to access and manage purchased tickets. 
+ Postconditions  The user has viewed the available ticket information or initiated another ticket purchase. 
+Main Flow:
+1. The user opens the My Tickets section.
+2. The system displays the available purchased tickets.
+3. The user reviews the ticket information.
+4. The user sorts or filters purchased tickets using the available controls.
+5. The system updates the displayed tickets.
+Alternative Flows:
+- A1: The user has no purchased tickets. The system displays an appropriate empty state.
+- A2: No tickets match the selected sorting or filtering criteria. The system communicates that no matching tickets are available.
+
+UC-023 Change Account Password
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated. 
+ Trigger  The user wants to change the account password. 
+ Postconditions  The account password is updated successfully, or the system informs the user that the change could not be completed. 
+Main Flow:
+1. The user opens the password change section.
+2. The system displays the password change form.
+3. The user enters the current password.
+4. The user enters a new password.
+5. The user repeats the new password.
+6. The user submits the form.
+7. The system validates the provided information.
+8. The system processes the password change.
+9. The system displays feedback about the result.
+Alternative Flows:
+- A1: A required password field is incomplete. The system displays a validation message.
+- A2: The new password and its confirmation do not match. The system informs the user.
+- A3: The current password is incorrect. The system informs the user.
+- A4: The password change cannot be completed. The system displays an appropriate error message.
+
+UC-024 Manage Notification Preferences
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated and in My Account page. 
+ Trigger  The user wants to manage notification preferences. 
+ Postconditions  The available notification preferences are updated. 
+Main Flow:
+1. The user navigates to the notification preferences section.
+2. The system displays the available notification options.
+3. The user enables or disables a news notification option.
+4. The user subscribes to route-specific notifications.
+5. The system processes and displays the changes.
+Alternative Flows:
+- A1: The user changes an existing notification preference. The system updates the setting.
+
+UC-025 Save a Route as a Favourite
+Primary Actor: Registered User
+Preconditions: The user is signed in and opens route selection page.
+Trigger: The user wants to save the selected route as a favourite.
+Postconditions: The selected route is added to the user’s Favourite Routes list.
+Main Flow:
+1. The user selects an available route.
+2. The user opens the Buy Ticket option for that route.
+3. The system displays the route details and a Save Route button.
+4. The user selects Save Route.
+5. The system saves the route to the user’s Favourite Routes.
+6. The system confirms that the route has been saved.
+Alternative Flows:
+- A1: The route is already saved. The user selects the Delete Saved Route button, and the system removes the route from the Favourite Routes list.
+
+UC-026 View and Remove Favourite Routes
+Primary Actor: Registered User
+Preconditions: The user is signed in and on the My Account page.
+Trigger: The user wants to view or remove a saved route.
+Postconditions: The Favourite Routes list shows the routes that remain saved.
+Main Flow:
+1. The user opens the Favourite Routes section.
+2. The system displays the saved routes.
+3. The user selects the Delete button for a route.
+4. The system removes that route from the saved routes.
+5. The system updates the list.
+Alternative Flows:
+- A1: No favourite routes are saved. The system displays an empty state.
+
+UC-027 View Purchase History and Repeat a Purchase
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated and in My Account section
+ Trigger  The user wants to review previous purchases or repeat a purchase. 
+ Postconditions  The purchase history is displayed, or the user proceeds with a repeat purchase. 
+Main Flow:
+1. The user opens the purchase history section.
+2. The system displays available purchase records.
+3. The user selects the repeat purchase option.
+4. The system initiates the purchase process.
+Alternative Flows:
+- A1: No purchase history is available. The system displays an appropriate empty state.
+- A2: The selected purchase cannot be repeated. The system informs the user.
+
+UC-028 Manage Saved Payment Cards
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated and in My Account section
+ Trigger  The user wants to view or manage saved payment cards. 
+ Postconditions  The user has viewed or updated the available payment card information. 
+Main Flow:
+1. The user opens the payment card management section.
+2. The system displays saved payment cards.
+3. The user reviews the displayed card information.
+4. The user selects the option to add a new payment card.
+5. The system redirects the user to the relevant payment service.
+6. The user provides the required card information.
+7. The system processes the card addition.
+8. The system displays feedback about the result.
+Alternative Flows:
+- A1: No saved payment cards are available. The system displays an appropriate empty state.
+- A2: Required card information is missing or invalid. The system displays validation feedback.
+- A3: The card addition process cannot be completed. The system informs the user.
+
+UC-029 Delete a User Account
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated and is in My Account section, and has access to the account deletion option. 
+ Trigger  The user wants to delete their account. 
+ Postconditions  The account is deleted following the required confirmation or verification steps, or remains unchanged if deletion is not completed. 
+Main Flow:
+1. The user opens the account management section.
+2. The user selects the account deletion option.
+3. The system displays the available confirmation or verification steps.
+4. The user reviews the information.
+5. The user confirms the account deletion.
+6. The system processes the deletion request.
+7. The system displays feedback about the result.
+Alternative Flows:
+- A1: The user cancels the deletion process. The account remains unchanged.
+- A2: Required confirmation or verification is not completed. The system does not delete the account.
+
+
+# 4. Security and Data Protection
+
+UC-030 Access Protected Account Pages
+Primary Actor: Website User
+Preconditions: -
+Trigger: The user requests access to a protected account page or function.
+Postconditions: Access is granted only when the user is authenticated and authorised.
+Main Flow:
+1. The user requests access to a protected account page or function.
+2. The system checks the user’s authentication and authorisation.
+3. The system grants access if the user is authenticated and authorised.
+4. The system displays the account information available to that user.
+Alternative Flows:
+- A1: The user is not authenticated. The system prompts the user to sign in.
+- A2: The user is authenticated but not authorised to access the requested information. The system denies access and does not display that information.
+
+UC-030 Sign Out and End the User Session
+ Primary Actor  Registered User 
+ Preconditions  The user is authenticated. 
+ Trigger  The user wants to sign out of the account. 
+ Postconditions  The authenticated session is terminated, and protected account content is no longer accessible without authentication. 
+Main Flow:
+1. The user selects the sign-out option.
+2. The system terminates the authenticated session.
+3. The system displays the unauthenticated website state.
+4. The user attempts to reopen a previously accessed protected page using browser navigation.
+5. The system requires authentication before providing access to protected content.
+Alternative Flows:
+- A1: The user attempts to refresh a protected page after signing out. The system prevents access to protected content without authentication.
+- A2: The user attempts to access another protected account page after signing out. The system prompts the user to sign in.
