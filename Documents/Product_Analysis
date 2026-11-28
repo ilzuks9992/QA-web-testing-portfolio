@@ -1,10 +1,10 @@
 ### Document Information
 
 Document: Product Analysis
-Identifier: QA-PA-2026-003
+Identifier: QA-PA-2026-004
 Project: QA Portfolio – Vivi.lv Manual Testing
 Website: https://www.vivi.lv
-Version: 3.0
+Version: 4.0
 Author: Ilze Brakovska
 Created: 2026-07-20
 Last Updated: 2026-11-28
@@ -41,13 +41,14 @@ Primary user groups include:
 These groups are defined by how they use the website. A person may belong to more than one group.
 
 
-### User Journey
+### Passenger Journey: Search and Buy a Ticket
 
-1. Open the Vivi.lv website
-2. Search for a train route
-3. Select a suitable train
-4. Purchase a ticket
-5. View the purchased ticket in the account
+1. Open the Vivi.lv website.
+2. Search for a train connection.
+3. Review the results and choose a train and ticket.
+4. Purchase the ticket as a guest or signed-in user.
+5. Access the purchased ticket through the available method.
+
 
 ###  Prioritised Functional Modules
 
@@ -111,12 +112,6 @@ Low Priority
 27. Discount Cards
     View or manage discount card details.
 
-### Assumptions
-
-* The analysis is based only on publicly available information from the Vivi.lv website.
-* Internal business requirements and technical documentation are not available.
-* Functionality is evaluated from the end user’s perspective.
-
 ### Out of Scope
 The following activities are outside the scope of this testing:
 
@@ -126,3 +121,36 @@ The following activities are outside the scope of this testing:
 * Advanced Performance Testing: Evaluating system performance, load capacity, and response times under different loads.
 * Security Testing Beyond the UI: Testing vulnerabilities that require specialized tools, elevated privileges, or access to internal system components.
 * English Language Version: Testing is limited to the Latvian (LV) version.
+
+
+### Assumptions
+
+AS-001 The analysis is based only on publicly available Vivi.lv website content. Internal business requirements, technical specifications, and backend processes are not available for review.
+AS-003 Functionality is evaluated from the end user’s perspective, based on observations of user interface.
+AS-005 Third-party services and integrations are assumed to be available and functioning as intended during the analysis.
+AS-006The analysis reflects functionality observed at the time of review and may not represent future system changes.
+AS-007 Test data, user accounts, and system configurations used during testing are considered representative of typical user scenarios.
+
+
+### Project and Testing Risks
+
+RISK-001: Website features or external services may change after the analysis.
+Mitigation: Review and update the requirements when changes are identified.
+RISK-002: Limited access to technical information may leave gaps in the analysis.
+Mitigation: Record the limitations and identify requirements needing further verification.
+RISK-003: Some scenarios may not be testable because required accounts, test data, or system access are unavailable.
+Mitigation: Record which scenarios could not be tested and prioritise them when access becomes available.
+
+
+### Open Questions
+
+Q-001: Which browsers and minimum browser versions are officially supported?
+Q-002: What performance requirements apply?
+Q-003: What password requirements apply to user accounts?
+Q-004: Which accessibility standards does the website aim to meet?
+Q-005: What are the session timeout and account security requirements?
+Q-006: What are the rules for ticket refunds, cancellations, and changes?
+Q-007: What should happen after repeated unsuccessful sign-in attempts? Is there a limit, such as a temporary lockout, delay, CAPTCHA, or another protective action?
+Q-008: Are there limits on the number of favourite routes or payment cards a user can save?
+
+
