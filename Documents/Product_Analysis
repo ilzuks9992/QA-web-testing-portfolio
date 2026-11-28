@@ -1,20 +1,20 @@
 ### Document Information
 
 Document: Product Analysis
-Identifier: QA-PA-2026-002
+Identifier: QA-PA-2026-003
 Project: QA Portfolio – Vivi.lv Manual Testing
 Website: https://www.vivi.lv
-Version: 2.0
+Version: 3.0
 Author: Ilze Brakovska
 Created: 2026-07-20
-Last Updated: 2026-10-30
+Last Updated: 2026-11-28
 
 
 ### Purpose of the Document:
 
 The purpose of this document is to analyse the Vivi.lv web application before starting the testing process.
 It provides an overview of the system, identifies its main features, target users, and functional modules, and establishes a foundation for planning and designing test activities.
-The information in this document will be used to create the Test Strategy, Checklists, Test Cases, and other testing documentation.
+The information in this document will be used to create the Test Strategy and other testing documentation.
 
 ### Product Overview
 
@@ -29,13 +29,25 @@ The website supports the company’s passenger transport services by offering tr
 
 ### Target Users
 
-The Vivi.lv website is intended for people who travel by train in Latvia.
-Primary users include:
-* Daily commuters
-* Students
-* Tourists
-* Occasional travellers
-* Senior citizens
+The Vivi.lv website is intended for people who need information about train travel in Latvia and want to plan or purchase a train journey online.
+
+Primary user groups include:
+
+- Prospective passengers: People searching for train routes, connections, schedules, or ticket information.
+- Guest users: People who want to purchase tickets without creating an account.
+- Registered users: People who sign in to access account features, such as viewing purchased tickets or managing personal settings.
+- Additional information seekers: People looking for train route changes, station information, news, announcements, or customer support.
+
+These groups are defined by how they use the website. A person may belong to more than one group.
+
+
+### User Journey
+
+1. Open the Vivi.lv website
+2. Search for a train route
+3. Select a suitable train
+4. Purchase a ticket
+5. View the purchased ticket in the account
 
 ###  Prioritised Functional Modules
 
@@ -99,20 +111,11 @@ Low Priority
 27. Discount Cards
     View or manage discount card details.
 
-### User Journey
-
-1. Open the Vivi.lv website
-2. Search for a train route
-3. Select a suitable train
-4. Purchase a ticket
-5. View the purchased ticket in the account
-
 ### Assumptions
 
 * The analysis is based only on publicly available information from the Vivi.lv website.
 * Internal business requirements and technical documentation are not available.
-* Functional behaviour is evaluated from the perspective of an end user.
-* The identified features and modules may be updated as the analysis progresses.
+* Functionality is evaluated from the end user’s perspective.
 
 ### Out of Scope
 The following activities are outside the scope of this testing:
