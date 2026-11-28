@@ -1,20 +1,19 @@
 ### Document Information
 
 Document: Test Summary Report
-Identifier: QA-TSR-2026-002
+Identifier: QA-TSR-2026-003
 Project: QA Portfolio – Vivi.lv Manual Testing
 Website: https://www.vivi.lv
-Version: 2.0
+Version: 3.0
 Author: Ilze Brakovska
 Created: 2026-10-31
-Last Updated: 2026-10-31
+Last Updated: 2026-11-28
 
 
 ### Purpose of the Document
 
 This document summarises the results of manual testing performed on the Vivi.lv website. It provides an overview of test execution, test results, and identified defects.
 The testing was performed according to the scope and approach defined in the Test Strategy.
-All identified defects were documented and registered in Jira, including their descriptions, actual results, and relevant evidence.
 
 ### Execution Notes
 
@@ -22,44 +21,60 @@ All identified defects were documented and registered in Jira, including their d
 * Testing end date: 31.10.2026
 * Main defects: Testing revealed several issues, including missing validation and feedback messages, incorrect language display, unavailable train information, problems with contact form submission and train search, as well as weaknesses in session management and sign-in security.
 * Reasons for blocked or unexecuted tests: Tests could not be completed due to unavailable test data (discount card), restricted security testing permissions, and unavailable Favourite Routes functionality in the user interface.
+* All identified defects were documented and registered in Jira, including their descriptions, actual results, and relevant evidence.
 
 Prepared by	Ilze Brakovska
 Reviewed by	Ilze Brakovska
 Executed by	Ilze Brakovska
 
+
 ### Testing results
+
+Testing coverage was 100% in Latvian version of the website. Totally 16 defects were identified and reported. Additionally, 7 tests were blocked.
 
 Testing Type	Planned	Executed	Passed	Failed	Blocked
 
-Functional	92	92	87	4	1
-Non-functional	18	18	11	5	1
+Functional	92	92	87	5	1
+Non-functional	18	18	11	6	1
 Security		13	15	9	2	1
-Business Rules 18	18	12	2	4
+Business Rules 18	18	12	3	4
 Smoke		7	7	7	0	0
 Sanity		4	4	4	0	0
 Regression	11	11	11	0	0
-Total			163	163	141	13	7
+Total			163	163	141	16	7
 
 
 ### Defect Summary
 
-This section summarises the defects identified during testing.
-Total Defects Identified: 20
-
-Defects by Severity
-
-Severity	Count
+Defects by Severity:
 Critical	0
 High		7
 Medium	11
-Low		2
+Low		5
+
+Defects by priority:
+
+High Priority
+Bug4: No validation message when train search fields are empty.
+Bug8: No informative message after an unsuccessful train search.
+Bug9: No clear validation message when departure and destination stations are identical.
+Bug10: No validation message when no payment method is selected.
+Bug15 After signing out, protected information can be reached
+Bug16 No limit for sign-in attempts
+
+Medium Priority
+Bug5: Keyboard Focus Indicators Are Missing or Difficult to See
+Bug6: The screen reader does not clearly announce transport details.
+
+Low Priority
+Bug1: The notifications section does not follow the selected language.
+Bug2: Selected train information is not displayed.
+Bug3: No feedback appears after contact form submission.
+Bug7: Contact form inputs do not display clear validation messages.
+Bug11-14: A route cannot be saved as a favourite.
 
 
-### Conclusion and Recommendations
+### Recommendations
 
-Manual testing of the Vivi.lv website identified defects affecting functionality, validation, language localisation, and session management. Some tests could not be completed due to missing test data, unavailable functionality, and restricted permissions.
-All identified defects were registered in Jira.
-
-Recommendations:
 * Resolve the identified defects and retest the affected functionality.
 * Complete blocked tests when the necessary conditions are available.
