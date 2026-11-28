@@ -37,47 +37,67 @@ Primary users include:
 * Occasional travellers
 * Senior citizens
 
-### Main Features
-  
-* Train search and timetable
-* Online ticket purchase
-* User registration and login
-* User profile management
-* Customer support
-* Travel information
-* News and Service Updates
+###  Prioritised Functional Modules
 
-### Functional Modules
+High Priority
+1. Train Search
+   Search for available train connections.
+2. Ticket Selection
+   Select a train and ticket for a journey.
+3. Ticket Purchase
+   Purchase a ticket as a guest or signed-in user.
+4. My Tickets
+   View and manage purchased tickets.
+5. Security and Session Management
+   Check authentication, end user sessions, and prevent unauthorised access to protected pages and account information.
 
-User Flow 1 – Visitor Experience
-* Navigation
-* Language Selection
-* Notifications
-* News
-* Train route changes
-* Map
-* Contact & Support
-* Accessibility
-* Click-to-Call
+Medium Priority
+6. Authentication
+   Register an account and sign in or out.
+7. Personal Information
+   View and update account details.
+8. Password Management
+   Change the account password.
+9. Payment Card Management
+   View and manage saved payment cards.
+10. Purchase History
+    View previous purchases and repeat a purchase.
+11. Contact and Support Information
+    View customer service contact details.
+12. Website Navigation
+    Move between website sections and pages.
+13. Language Selection
+    Change the website display language.
+14. Accessibility Settings
+    Configure available accessibility options.
+15. Account Deletion
+    Request deletion of the user account.
 
-User Flow 2 – Ticket Purchase
-* Train Search
-* Ticket Selection
-* Ticket Purchase
-
-User Flow 3 – Registered User
-* Authentication
-* My Tickets
-* Account Settings
-	- Personal Information
-	- Password
-	- Notifications
-	- Ticket Delivery
-	- Discount Cards
-* Payment Cards
-* Favourite Routes
-* Purchase History
-* Delete Account
+Low Priority
+16. Train Route Changes
+    View changes or disruptions affecting train routes or services.
+17. Train Routes and Train Information
+    View train routes and related train information.
+18. Station Information
+    View information about stations.
+19. Interactive Map
+    Open and use the website map.
+20. Contact Form
+    Submit a message through the website.
+21. Click-to-Call
+    Call customer service using a phone link on the website.
+22. News
+    Browse available news articles.
+23. News Search
+    Search for news articles by keyword using the Home Page search button.
+24. Notifications and Announcements
+    Open the notifications panel and view available announcements.
+25. Favourite Routes
+    Save, view, and remove favourite routes.
+26. Account Notification Preferences
+    Manage notification preferences in the user account.
+27. Discount Cards
+    View or manage discount card details.
 
 ### User Journey
 
